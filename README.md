@@ -6,66 +6,64 @@
 
 ![Developer working on computer](https://media.giphy.com/media/PI3QGKFN6XZUCMMqJm/giphy.gif)
 
-# 👋 Hi there, I'm Pravin
-
----
-
-I'm a Web Developer passionate about creating modern, responsive, and user-friendly websites and web applications. I enjoy turning ideas into practical digital solutions and continuously learning new technologies to improve my development skills.
-
-I believe good websites should not only look attractive but also provide a smooth, simple, and enjoyable experience for users.
-
----
 
 ## 👨‍💻 About Me
 
----
+<table>
+<tr>
+<td width="60%">
 
-I'm passionate about web development and building clean, responsive, and functional websites.
+### Hey! I'm Pravin 👋
 
-I enjoy working on real-world projects where I can combine creativity with programming to solve problems and create useful solutions.
+I'm a passionate **Web Developer** who enjoys creating modern, responsive and user-friendly web applications.
 
-I'm particularly interested in developing websites and web applications using modern frontend and backend technologies.
+- 🌐 Building responsive websites
+- 💻 Developing dynamic applications
+- ⚙️ Working with PHP & Laravel
+- 🎨 Creating clean user interfaces
+- 🧩 Exploring WordPress development
+- 🚀 Continuously learning new technologies
 
-I enjoy learning new tools, frameworks, and development techniques that help me write better and more efficient code.
+</td>
+<td width="40%" align="center">
 
-I also like exploring different ideas and experimenting with new technologies to expand my knowledge and improve my projects.
+<img src="https://media.giphy.com/media/PI3QGKFN6XZUCMMqJm/giphy.gif" width="250" alt="Developer working at a computer">
+
+</td>
+</tr>
+</table>
 
 ---
 
 ## 💡 What I Do
 
----
+| 🌐 Web Development | 🎨 UI Development |
+|---|---|
+| Responsive websites | Modern interfaces |
+| Dynamic applications | Clean layouts |
 
-* 🌐 Build responsive and user-friendly websites
-* 🎨 Create modern and clean user interfaces
-* 💻 Develop dynamic web applications
-* ⚙️ Build backend functionality using PHP and Laravel
-* 🧩 Create websites using WordPress
-* 📱 Focus on responsive design for different devices
-* 🚀 Continuously learn and improve my development skills
-
----
-
-## 🚀 Skills
-
----
-
-* HTML
-* CSS
-* JavaScript
-* Bootstrap
-* Tailwind CSS
-* PHP
-* Laravel
-* Basic WordPress
+| ⚙️ Backend Development | 🧩 CMS Development |
+|---|---|
+| PHP & Laravel | WordPress |
+| Server-side functionality | Website customization |
 
 ---
 
 ## 🎯 My Goals
 
+- 📚 Improve my technical knowledge
+- 🚀 Build meaningful real-world projects
+- 💡 Explore modern development technologies
+- 🤝 Collaborate with other developers
+
 ---
 
-My goal is to become a skilled and well-rounded Web Developer by continuously improving my technical knowledge and building meaningful projects.
+## 🤝 Let's Connect
+
+📧 [Email Me](mailto:pra2003vin@gmail.com)
+
+🐙 [GitHub Profile](https://github.com/Pravin200303)
+projects.
 
 I want to create applications that are useful, reliable, and easy to use while continuing to explore new technologies and development practices.
 
