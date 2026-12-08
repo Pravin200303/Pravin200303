@@ -1,6 +1,10 @@
 
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20I'm%20Pravin&fontSize=40&animation=fadeIn)
 
+
+![HTML](https://img.shields.io/badge/HTML-Certified-orange?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-Certified-yellow?style=for-the-badge)
+
 ## 👨‍💻 Coding Mode
 
 ![Developer working on computer](https://media.giphy.com/media/PI3QGKFN6XZUCMMqJm/giphy.gif)
