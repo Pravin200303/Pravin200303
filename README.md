@@ -1,4 +1,6 @@
 
+![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hi%20I'm%20Pravin&fontSize=40&animation=fadeIn)
+
 ## 👨‍💻 Coding Mode
 
 ![Developer working on computer](https://media.giphy.com/media/PI3QGKFN6XZUCMMqJm/giphy.gif)
